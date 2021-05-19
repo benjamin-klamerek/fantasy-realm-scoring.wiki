@@ -2,9 +2,11 @@ Hi,
 
 **What is used on my phone ?**
 
-This application requires camera access for scanning cards (for score calculation). No picture is saved.
+- This application requires camera access for scanning cards (for score calculation). No picture is saved.
 
-We are also saving preferences to keep configuration like your language.
+- we save preferences to keep configuration like your language.
+
+- Text recognition is based on MLKit. It may require an internet access on the first launch to download the model.
 
 **Is there any data collected ?**
 
