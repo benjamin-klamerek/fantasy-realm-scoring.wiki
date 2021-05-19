@@ -2,7 +2,7 @@ Hi,
 
 **What is used on my phone ?**
 
-This application requires camera access for scanning cards (for score calculation). No picture are saved.
+This application requires camera access for scanning cards (for score calculation). No picture is saved.
 
 We are also saving preferences to keep configuration like your language.
 
