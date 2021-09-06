@@ -2,6 +2,7 @@
 
 - fix bug about dwarvish infantry (thank Elder Ward for finding this one)
 - move underground cavern card on selection screen (regroup it with other lands)
+- display card number (optional)
 
 # v 0.2
 
