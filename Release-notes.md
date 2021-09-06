@@ -1,3 +1,8 @@
+# v 0.3
+
+- fix bug about dwarvish infantry (thank Elder Ward for finding this one)
+- move underground cavern card on selection screen (regroup it with other lands)
+
 # v 0.2
 
 - display keyboard automatically when adding new player
