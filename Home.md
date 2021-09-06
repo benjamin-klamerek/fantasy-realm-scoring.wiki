@@ -4,4 +4,6 @@ Welcome to the fantasy-realm-scoring wiki!
 
 [Privacy policy](https://github.com/benjamin-klamerek/fantasy-realm-scoring/wiki/Privacy-Policy)
 
+[Add another language](https://github.com/benjamin-klamerek/fantasy-realm-scoring/wiki/Add-another-language)
+
 
