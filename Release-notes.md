@@ -1,3 +1,8 @@
+# v 0.4
+
+- increase lib version (purely technical)
+- add russian language (thanks to Алексей Юшин for the translation)
+
 # v 0.3
 
 - fix bug about dwarvish infantry (thank Elder Ward for finding this one)
