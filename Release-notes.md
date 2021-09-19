@@ -1,4 +1,4 @@
-# v 0.4.1
+# v 0.5
 
 - fix typo in russian + workaround to fix text recognition (thanks to Алексей Юшин for contribution)
 - add tip when scanning
