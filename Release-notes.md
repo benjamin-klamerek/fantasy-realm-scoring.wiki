@@ -1,3 +1,10 @@
+# v 0.6
+
+- german added (Thanks to ncZabien)
+- fix crash when removing a card with selection (like mirage)
+- add jester promo card
+- adapt screen elements size
+
 # v 0.5
 
 - fix typo in russian + workaround to fix text recognition (thanks to Алексей Юшин for contribution)
