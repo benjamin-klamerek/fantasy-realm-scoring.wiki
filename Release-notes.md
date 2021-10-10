@@ -1,3 +1,7 @@
+# v 0.7
+- fix calculation bug about Elven Archers
+- Switch to java 11 (purely technical)
+
 # v 0.6
 
 - german added (Thanks to ncZabien)
