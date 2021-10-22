@@ -1,3 +1,6 @@
+# v 0.10
+- found a fix about locale
+
 # v 0.8
 - fix bug about warhorse card
 - try to fix bug about locale (not 100% sure, not reproductible on emulator)
