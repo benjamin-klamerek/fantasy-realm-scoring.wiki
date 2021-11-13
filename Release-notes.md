@@ -1,5 +1,5 @@
 # v 0.11
-- spanish added (thanks to Nicolás)
+- spanish added (thanks to Nicolás Ezequiel Sosa Ialazzo)
 
 # v 0.10
 - found a fix about locale
