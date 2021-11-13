@@ -1,3 +1,6 @@
+# v 0.11
+- spanish added (thanks to Nicolás)
+
 # v 0.10
 - found a fix about locale
 
