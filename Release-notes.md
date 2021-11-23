@@ -1,3 +1,7 @@
+# v 0.12
+- expansion
+- many fixes about existing rules (blank priority, book of change, ...)
+
 # v 0.11
 - spanish added (thanks to Nicolás Ezequiel Sosa Ialazzo)
 
