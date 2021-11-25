@@ -1,3 +1,7 @@
+# v 0.13
+- Move Garden to other land cards
+- Refresh score when users are added or removed
+
 # v 0.12
 - expansion
 - many fixes about existing rules (blank priority, book of change, ...)
