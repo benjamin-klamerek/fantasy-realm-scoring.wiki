@@ -1,3 +1,9 @@
+# v 0.14
+- Fix regression about jester card
+- Fix bug when transforming a card : effect could be kept even when clearing the hand
+- Remove foreign language names
+- Add expansion card names in Spanish (rules are still missing)
+
 # v 0.13
 - Move Garden to other land cards
 - Refresh score when users are added or removed
