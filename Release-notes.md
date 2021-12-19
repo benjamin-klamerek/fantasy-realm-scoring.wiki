@@ -1,3 +1,11 @@
+# v 0.15
+- Add phoenix promo card
+- Scan doesn't remove anymore previous cards (there is a "clear" button)
+- Blanked cards have their titles "striked"
+- Player can be renamed by long click action
+- German translation fixed (Thank Nicolai)
+- "Discard area" button is replaced by a dedicated item above player list for more readability
+
 # v 0.14
 - Fix regression about jester card
 - Fix bug when transforming a card : effect could be kept even when clearing the hand
