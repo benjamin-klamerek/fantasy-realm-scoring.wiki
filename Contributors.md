@@ -1,4 +1,5 @@
 - ncZabien for German translation
 - Алексей Юшин for Russian translation
 - Nicolás Ezequiel Sosa Ialazzo for Spanish translation
+- NicolaiRuckel for fixing German translation
 - [Les joueurs du fort](http://www.lesjoueursdufort.fr/) for heavy testing and support
