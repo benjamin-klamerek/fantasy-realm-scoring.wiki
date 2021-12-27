@@ -1,3 +1,8 @@
+# v 0.16
+- Fix cavern card name (english)
+- Workaround implemented if scan fails (only tested with emulators)
+- Add option to force chip colors (to help manual card search)
+
 # v 0.15
 - Add phoenix promo card
 - Scan doesn't remove anymore previous cards (there is a "clear" button)
