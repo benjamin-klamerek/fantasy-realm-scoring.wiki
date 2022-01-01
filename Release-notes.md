@@ -1,3 +1,7 @@
+# v 0.17
+- Fix Enchantress card name 
+- add hungarian translation for base game
+
 # v 0.16
 - Fix cavern card name (english)
 - Workaround implemented if scan fails (only tested with emulators)
