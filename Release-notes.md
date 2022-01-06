@@ -1,3 +1,8 @@
+# v 0.18
+- Fix bug abour discard area (even if scoring is not visible, rules like blanked where still applied)
+- Review theme (day night)
+- Rename french card to stick with second edition
+
 # v 0.17
 - Fix Enchantress card name 
 - add hungarian translation for base game
