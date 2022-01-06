@@ -1,7 +1,7 @@
 # v 0.18
 - Fix bug about discard area (even if scoring is not visible, rules like blanked where still applied)
 - Review theme (day night)
-- Rename french card to stick with second edition
+- Rename french card "Cheval de guerre" to "Destrier" because of the second edition (scan still works with both editions)
 
 # v 0.17
 - Fix Enchantress card name 
