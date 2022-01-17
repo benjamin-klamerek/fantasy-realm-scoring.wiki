@@ -1,7 +1,7 @@
 # v 0.19
 - Fix bug about blanking rules order
 - Fix Basilik rules
-- Add scroll to parameters screen
+- Add scroll to settings screen
 
 # v 0.18
 - Fix bug about discard area (even if scoring is not visible, rules like blanked where still applied)
