@@ -1,3 +1,6 @@
+# v 0.20
+- Fix bug about max hand size (which is 9)
+
 # v 0.19
 - Fix bug about blanking rules order
 - Fix Basilik rules
