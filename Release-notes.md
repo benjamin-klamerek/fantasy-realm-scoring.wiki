@@ -1,3 +1,6 @@
+# v 0.21
+- Fix bug about Chapel bonus rule
+
 # v 0.20
 - Fix bug about max hand size (which is 9)
 
