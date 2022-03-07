@@ -1,5 +1,6 @@
 # v 0.22
 - Fix display bug (Great flood title does not appear if expansion activated and no card number)
+- Fix rule with Doppelgänger and Collector
 
 # v 0.21
 - Fix bug about Chapel bonus rule
