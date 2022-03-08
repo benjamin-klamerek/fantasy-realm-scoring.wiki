@@ -1,3 +1,6 @@
+# v 0.23
+- Fix Genie card
+
 # v 0.22
 - Fix display bug (Great flood title does not appear if expansion activated and no card number)
 - Fix rule with Doppelgänger and Collector
