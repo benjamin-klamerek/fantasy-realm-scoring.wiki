@@ -1,5 +1,7 @@
 # v 0.23
 - Fix Genie card
+- Add numbers as bullet points
+- Add option to remove already selected cards when building hand
 
 # v 0.22
 - Fix display bug (Great flood title does not appear if expansion activated and no card number)
