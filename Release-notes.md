@@ -1,3 +1,6 @@
+# v 0.24
+- Fix bug about option to remove already selected cards (this is what happen when you're too lazy for TDD)
+
 # v 0.23
 - Fix Genie card
 - Add numbers as bullet points
