@@ -1,3 +1,8 @@
+# v 0.24/0.26
+- Fix selection card behavior when using manual mode (remove cards not selected)
+- Animations added (about transitions)
+- Remove button for details
+
 # v 0.24/0.25
 - Fix bug about option to remove already selected cards (this is what happen when you're too lazy for TDD)
 
