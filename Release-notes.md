@@ -1,4 +1,4 @@
-# v 0.24/0.26
+# v 0.26
 - Fix selection card behavior when using manual mode (remove cards not selected)
 - Animations added (about transitions)
 - Remove button for details
