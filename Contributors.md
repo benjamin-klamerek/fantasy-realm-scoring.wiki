@@ -3,4 +3,5 @@
 - Nicolás Ezequiel Sosa Ialazzo for Spanish translation
 - NicolaiRuckel for fixing German translation
 - Gábor Miszlovics for hungarian translation
+- mariusz-zawadzki for polish translation
 - [Les joueurs du fort](http://www.lesjoueursdufort.fr/) for heavy testing and support
