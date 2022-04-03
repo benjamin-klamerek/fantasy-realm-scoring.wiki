@@ -1,3 +1,6 @@
+# v 0.27
+- polish translation (added by mariusz-zawadzki)
+
 # v 0.26
 - Fix selection card behavior when using manual mode (remove cards not selected)
 - Animations added (about transitions)
