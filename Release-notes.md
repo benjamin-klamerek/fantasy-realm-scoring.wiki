@@ -1,3 +1,7 @@
+# v 0.28
+- add "on the fly" scan mode (beta)
+- fix bug about Swamp and Rangers
+
 # v 0.27
 - polish translation (added by mariusz-zawadzki)
 
