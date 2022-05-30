@@ -1,5 +1,5 @@
 # v 0.29
- - keep scanned card whenorientation changed with "on the fly" mode 
+ - keep scanned card when orientation changed with "on the fly" mode 
  - add czech language (Daniel Novák)
 
 # v 0.28
