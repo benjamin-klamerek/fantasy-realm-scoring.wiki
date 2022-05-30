@@ -4,4 +4,5 @@
 - NicolaiRuckel for fixing German translation
 - Gábor Miszlovics for hungarian translation
 - mariusz-zawadzki for polish translation
+- Daniel Novák for czech translation
 - [Les joueurs du fort](http://www.lesjoueursdufort.fr/) for heavy testing and support
