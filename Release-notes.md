@@ -1,3 +1,8 @@
+# v 0.30
+ - fix typo in polish
+ - Add button to clear scores but keeping players
+ - add czech translation for expansion
+
 # v 0.29
  - keep scanned card when orientation changed with "on the fly" mode 
  - add czech language (Daniel Novák)
