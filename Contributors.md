@@ -1,3 +1,4 @@
+- Loue Rey for French translation 
 - ncZabien for German translation
 - Алексей Юшин for Russian translation
 - Nicolás Ezequiel Sosa Ialazzo for Spanish translation
