@@ -1,3 +1,4 @@
+- @mod_noise for Ukrainian translation
 - Loue Rey for French translation 
 - ncZabien for German translation
 - Алексей Юшин for Russian translation
