@@ -1,3 +1,6 @@
+# v 0.34
+ - Fix miscalculation with Dark Queen and Phoenix
+
 # v 0.33
  - Typo
 
